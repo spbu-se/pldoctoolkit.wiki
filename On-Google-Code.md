@@ -1,0 +1,1 @@
+To re-publish, delete or do any other operations with original Google Code hosted project (in case you have a permission), go [there](https://code.google.com/p/pldoctoolkit/adminAdvanced).
